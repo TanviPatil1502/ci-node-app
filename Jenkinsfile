@@ -5,7 +5,8 @@ pipeline {
 
   stage('Clone') {
    steps {
-    git 'https://github.com/TanviPatil1502/ci-node-app.git'
+    git branch: 'main',
+    url: 'https://github.com/TanviPatil1502/ci-node-app.git'
    }
   }
 
